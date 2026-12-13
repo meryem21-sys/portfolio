@@ -93,6 +93,10 @@
     .chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}
     .chip{padding:5px 12px;border-radius:50px;font-size:.76rem;font-weight:700;background:rgba(31,95,168,.1);border:1px solid rgba(31,95,168,.22);color:var(--teal)}
     .chip.b{background:rgba(31,56,100,.1);border-color:rgba(31,56,100,.22);color:var(--blue2)}
+    .ic{flex-shrink:0;display:inline-block;vertical-align:-3px}
+    .hc-row .ic{color:var(--teal)}
+    .btn .ic{margin-right:6px}
+    .ci-ico .ic{color:var(--teal)}
     .hc-row{display:flex;align-items:center;gap:10px;font-size:.83rem;color:var(--gray1);padding:8px 0;border-top:1px solid var(--border)}
     .hc-row strong{color:var(--white)}
     .dot-g{color:#15803d;font-size:.6rem}
@@ -263,7 +267,7 @@
     .ctab.active{background:rgba(31,95,168,.12);border-color:var(--teal);color:var(--teal)}
     .code-panel{display:none}.code-panel.active{display:block}
     .code-block-wrap{position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--border)}
-    .code-block-wrap pre{margin:0;background:#282c34;max-height:420px;overflow-y:auto;font-size:.82rem;line-height:1.65}
+    .code-block-wrap pre{margin:0;background:#282c34;color:#abb2bf;max-height:420px;overflow-y:auto;font-size:.82rem;line-height:1.65}
     .code-block-wrap pre code{font-family:'JetBrains Mono','Fira Code','Courier New',monospace;font-size:.82rem}
     .cb-header{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;background:#1e2436;border-bottom:1px solid #2c3446}
     .cb-lang{font-size:.72rem;font-weight:700;letter-spacing:1px;color:var(--teal);text-transform:uppercase}
@@ -341,8 +345,8 @@
         </div>
         <div class="cta-row">
           <a href="#projects" class="btn btn-p">Voir mes projets →</a>
-          <a href="CV_MeryemLachgar_2026.pdf" target="_blank" class="btn btn-o">📄 CV (FR)</a>
-          <a href="CV_MeryemLachgar_2026_EN.pdf" target="_blank" class="btn btn-o">📄 CV (EN)</a>
+          <a href="CV_MeryemLachgar_2026.pdf" target="_blank" class="btn btn-o"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg> CV (FR)</a>
+          <a href="CV_MeryemLachgar_2026_EN.pdf" target="_blank" class="btn btn-o"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg> CV (EN)</a>
         </div>
       </div>
 
@@ -357,11 +361,11 @@
             <span class="chip b">Python</span><span class="chip b">QlikView</span><span class="chip b">DAX</span>
           </div>
           <div class="hc-row"><span class="dot-g">●</span><span><strong>Statut :</strong> En poste</span></div>
-          <div class="hc-row">📍 <span><strong>Localisation :</strong> Paris — mobilité France &amp; Maroc</span></div>
-          <div class="hc-row">🎓 <span><strong>Diplôme :</strong> Master 2 MIAGE — Paris-Saclay</span></div>
-          <div class="hc-row">🏢 <span><strong>Poste actuel :</strong> Université Gustave Eiffel</span></div>
-          <div class="hc-row">📝 <span><strong>Mémoire M2 :</strong> Gouvernance & performance supply chain</span></div>
-          <div class="hc-row">📞 <span><strong>Téléphone :</strong> +33 7 64 02 76 64</span></div>
+          <div class="hc-row"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> <span><strong>Localisation :</strong> Paris — mobilité France &amp; Maroc</span></div>
+          <div class="hc-row"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg> <span><strong>Diplôme :</strong> Master 2 MIAGE — Paris-Saclay</span></div>
+          <div class="hc-row"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18Z"/><path d="M6 12H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2"/><path d="M18 9h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-2"/><path d="M10 6h4M10 10h4M10 14h4M10 18h4"/></svg> <span><strong>Poste actuel :</strong> Université Gustave Eiffel</span></div>
+          <div class="hc-row"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></svg> <span><strong>Mémoire M2 :</strong> Gouvernance & performance supply chain</span></div>
+          <div class="hc-row"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> <span><strong>Téléphone :</strong> +33 7 64 02 76 64</span></div>
         </div>
       </div>
     </div>
@@ -438,30 +442,26 @@
 
       <div class="fi" style="transition-delay:.15s">
         <div class="rapports-card">
-          <h4>📄 Rapports d'activité & livrables académiques</h4>
+          <h4>Rapports d'activité & livrables académiques</h4>
           <div class="rapport-item">
-            <div class="ri-icon">📘</div>
             <div>
               <div class="ri-title">Mémoire M2 — Gouvernance & performance supply chain</div>
               <div class="ri-meta">RATP · Université Paris-Saclay · 2025</div>
             </div>
           </div>
           <div class="rapport-item">
-            <div class="ri-icon">📗</div>
             <div>
               <div class="ri-title">Rapport d’activités — Analyse de données logistique</div>
               <div class="ri-meta">RATP CSP LOG · Paris-Saclay · 2024</div>
             </div>
           </div>
           <div class="rapport-item">
-            <div class="ri-icon">📙</div>
             <div>
               <div class="ri-title">Rapport d’activités — Pilotage BI logistique RATP</div>
               <div class="ri-meta">RATP DPG-LDT · Paris-Saclay · 2023</div>
             </div>
           </div>
           <div class="rapport-item">
-            <div class="ri-icon">📕</div>
             <div>
               <div class="ri-title">Rapport d’activités — Application QlikView CACF</div>
               <div class="ri-meta">Crédit Agricole Consumer Finance · 2022</div>
@@ -493,7 +493,6 @@
     </div>
     <div class="skills-grid">
       <div class="sk-card fi">
-        <div class="sk-ico">📊</div>
         <div class="sk-cat">BI & Reporting</div>
         <div class="tags-cloud">
           <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">QlikView</span><span class="tag">Qlik Sense</span>
@@ -501,7 +500,6 @@
         </div>
       </div>
       <div class="sk-card fi" style="transition-delay:.06s">
-        <div class="sk-ico">🗄️</div>
         <div class="sk-cat">SQL & Bases de données</div>
         <div class="tags-cloud">
           <span class="tag">SQL</span><span class="tag">PL-SQL</span><span class="tag">Oracle</span><span class="tag">SQL Server</span>
@@ -510,7 +508,6 @@
         </div>
       </div>
       <div class="sk-card fi" style="transition-delay:.12s">
-        <div class="sk-ico">⚙️</div>
         <div class="sk-cat">ETL & Data Engineering</div>
         <div class="tags-cloud">
           <span class="tag">Talend Open Studio</span><span class="tag">SAS EG</span><span class="tag">Batch / Macros</span>
@@ -519,7 +516,6 @@
         </div>
       </div>
       <div class="sk-card fi" style="transition-delay:.18s">
-        <div class="sk-ico">🐍</div>
         <div class="sk-cat">Python & Analytique</div>
         <div class="tags-cloud">
           <span class="tag">Python</span><span class="tag">pandas</span><span class="tag">NumPy</span>
@@ -528,7 +524,6 @@
         </div>
       </div>
       <div class="sk-card fi" style="transition-delay:.24s">
-        <div class="sk-ico">☁️</div>
         <div class="sk-cat">Cloud & Architecture</div>
         <div class="tags-cloud">
           <span class="tag">Databricks</span>
@@ -537,7 +532,6 @@
         </div>
       </div>
       <div class="sk-card fi" style="transition-delay:.3s">
-        <div class="sk-ico">🏛️</div>
         <div class="sk-cat">Gouvernance & Métier</div>
         <div class="tags-cloud">
           <span class="tag">Gouvernance de la donnée</span><span class="tag">Définitions KPI</span><span class="tag">Règles de gestion</span>
@@ -603,9 +597,9 @@
             Résultats mesurés : temps de traitement ETL réduit de 60 % · incidents production réduits · KPI formalisés pour 100 M€ de stocks
           </div>
           <div>
-            <div class="rapport-badge">📘 Mémoire M2 — Gouvernance & performance supply chain</div>
-            <div class="rapport-badge">📗 Rapport d'activités M1 — Analyse de données logistique</div>
-            <div class="rapport-badge">📙 Rapport d'activités L3 — Pilotage BI logistique RATP</div>
+            <div class="rapport-badge">Mémoire M2 — Gouvernance & performance supply chain</div>
+            <div class="rapport-badge">Rapport d'activités M1 — Analyse de données logistique</div>
+            <div class="rapport-badge">Rapport d'activités L3 — Pilotage BI logistique RATP</div>
           </div>
           <div class="exp-tags">
             <span class="exp-tag">Power BI</span><span class="exp-tag">Talend</span><span class="exp-tag">Oracle SQL</span>
@@ -636,7 +630,7 @@
             Résultats : contrôles centralisés et automatisés · traçabilité renforcée (logs horodatés) · reportings fiabilisés · déploiement mensuel maîtrisé
           </div>
           <div>
-            <div class="rapport-badge">📕 Rapport d'activités L3 — Création d'une application de contrôle sur QlikView</div>
+            <div class="rapport-badge">Rapport d'activités L3 — Création d'une application de contrôle sur QlikView</div>
           </div>
           <div class="exp-tags">
             <span class="exp-tag">QlikView</span><span class="exp-tag">SAS EG</span><span class="exp-tag">SQL</span>
@@ -715,7 +709,7 @@
       <div class="cert-card fi" style="transition-delay:.12s">
         <div class="cert-visual">
           <div class="cert-badge-fallback flat">
-            <span class="cb-logo" style="color:#f59e0b">⚡ Power BI</span>
+            <span class="cb-logo" style="color:#f59e0b">Power BI</span>
             <span class="cb-title" style="font-size:.85rem">Formation certifiante</span>
             <span class="cb-rule"></span>
             <span class="cb-sub">ORSYS</span>
@@ -831,15 +825,15 @@
         <div class="pcard-detail">
           <div class="pd-left">
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🏢</span> Contexte</div>
+              <div class="pd-label">Contexte</div>
               <div class="pd-text">La RATP gère ~<strong>100 M€ de stocks logistiques</strong> répartis sur deux plateformes (~20 000 m²). Chaque département pilotait ses propres outils en silo, rendant tout pilotage transversal impossible. Dans un contexte d'ouverture à la concurrence en Île-de-France, la direction a engagé une centralisation du reporting de la filière logistique industrielle.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🎯</span> Objectif</div>
+              <div class="pd-label">Objectif</div>
               <div class="pd-text">Industrialiser une chaîne BI bout en bout (ETL → Datamart → Power BI) pour <strong>fiabiliser le reporting mensuel</strong>, fournir des KPI actionnables à la direction financière et accompagner les décisions de réduction des stocks. Quatre tableaux de bord livrés : réduction des stocks, MAD câbles, dépréciation, analyse des dettes.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🗃️</span> Données</div>
+              <div class="pd-label">Données</div>
               <div class="pd-text"><ul>
                 <li>OSKAR (GMAO) — stocks consommables, stocks dormants, stocks à rotation lente</li>
                 <li>Oracle ERP (IPROC / PO Oracle) — commandes, approvisionnements</li>
@@ -849,7 +843,7 @@
               </ul></div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🛠️</span> Technologies</div>
+              <div class="pd-label">Technologies</div>
               <div class="tech-chips">
                 <span class="tc">Talend Open Studio</span><span class="tc">Oracle SQL / PL-SQL</span>
                 <span class="tc">Power BI Desktop</span><span class="tc">DAX</span>
@@ -858,7 +852,7 @@
               </div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">📈</span> Résultats</div>
+              <div class="pd-label">Résultats</div>
               <div class="result-row">
                 <div class="res-kpi"><div class="res-kpi-v">–60%</div><div class="res-kpi-l">Temps traitement ETL</div></div>
                 <div class="res-kpi"><div class="res-kpi-v">100M€</div><div class="res-kpi-l">Stocks pilotés</div></div>
@@ -868,7 +862,7 @@
             </div>
           </div>
           <div class="pd-right">
-            <div class="pd-cap-label">🖥️ Aperçu interactif — Dashboard Power BI</div>
+            <div class="pd-cap-label">Aperçu interactif — Dashboard Power BI</div>
             <div class="pd-iframe-wrap">
               <iframe src="ratp_stocks.html" title="Dashboard RATP" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
               <div class="pd-iframe-overlay"></div>
@@ -903,15 +897,15 @@
         <div class="pcard-detail">
           <div class="pd-left">
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🏢</span> Contexte</div>
+              <div class="pd-label">Contexte</div>
               <div class="pd-text">Le pôle Suivi d'Activité Commerce du <strong>Crédit Agricole Consumer Finance</strong> (leader européen du crédit à la consommation) produit les indicateurs commerciaux de l'entreprise (production, ouvertures, FDP, PSP) à partir de tables du datamart. Les contrôles de données étaient dispersés, peu traçables, et tout incident non détecté pouvait fausser les indicateurs remontés à la direction.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🎯</span> Objectif</div>
+              <div class="pd-label">Objectif</div>
               <div class="pd-text">Concevoir et déployer une <strong>application QlikView centralisée</strong> pour superviser les flux SI/datamart, automatiser les contrôles de qualité (exactitude, complétude, cohérence, ponctualité) et émettre des alertes en cas d'anomalie — avec traçabilité complète via scripts SAS batch. Mises en production mensuelles gérées en autonomie.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🗃️</span> Données</div>
+              <div class="pd-label">Données</div>
               <div class="pd-text"><ul>
                 <li>Tables du datamart CACF — indicateurs commerciaux (FDP, PSP, production, ouvertures)</li>
                 <li>Journaux d'exécution des batchs (quotidiens, hebdomadaires, mensuels)</li>
@@ -920,7 +914,7 @@
               </ul></div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🛠️</span> Technologies</div>
+              <div class="pd-label">Technologies</div>
               <div class="tech-chips">
                 <span class="tc">QlikView (scripting, modélisation, KPI)</span>
                 <span class="tc">SAS EG (batch, macros génériques)</span>
@@ -930,7 +924,7 @@
               </div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">📈</span> Résultats</div>
+              <div class="pd-label">Résultats</div>
               <div class="result-row">
                 <div class="res-kpi"><div class="res-kpi-v">5</div><div class="res-kpi-l">Onglets supervision</div></div>
                 <div class="res-kpi"><div class="res-kpi-v">24</div><div class="res-kpi-l">Tables supervisées</div></div>
@@ -940,7 +934,7 @@
             </div>
           </div>
           <div class="pd-right">
-            <div class="pd-cap-label">🖥️ Aperçu interactif — Application QlikView</div>
+            <div class="pd-cap-label">Aperçu interactif — Application QlikView</div>
             <div class="pd-iframe-wrap">
               <iframe src="cacf_qlikview.html" title="Application QlikView CACF" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
               <div class="pd-iframe-overlay"></div>
@@ -975,15 +969,15 @@
         <div class="pcard-detail">
           <div class="pd-left">
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🏢</span> Contexte</div>
+              <div class="pd-label">Contexte</div>
               <div class="pd-text">La fraude à la carte bancaire représente des milliards d'euros de pertes annuelles pour le secteur financier. Ce projet académique (cours IAS — Informatique et Aide à la Décision) simule une mission de détection automatique sur un <strong>dataset réel Kaggle</strong> : 284 807 transactions européennes de septembre 2013, dont seulement 492 fraudes (0,172 %).</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🎯</span> Objectif</div>
+              <div class="pd-label">Objectif</div>
               <div class="pd-text">Construire un pipeline ML robuste et reproductible pour <strong>maximiser la détection des fraudes</strong> (rappel élevé) tout en maîtrisant les faux positifs. Gérer le déséquilibre extrême de classes (99,83 % vs 0,17 %), choisir les bonnes métriques (PR-AUC > ROC-AUC) et calibrer le seuil selon la contrainte métier.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🗃️</span> Données</div>
+              <div class="pd-label">Données</div>
               <div class="pd-text"><ul>
                 <li><strong>284 807 transactions</strong> bancaires — porteurs européens, septembre 2013</li>
                 <li>Variables V1–V28 (PCA anonymisée), Time, Amount, Class (0=légitime / 1=fraude)</li>
@@ -992,7 +986,7 @@
               </ul></div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🛠️</span> Technologies</div>
+              <div class="pd-label">Technologies</div>
               <div class="tech-chips">
                 <span class="tc">Python · pandas · NumPy</span>
                 <span class="tc">scikit-learn (Pipeline, GridSearchCV)</span>
@@ -1002,7 +996,7 @@
               </div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">📈</span> Résultats</div>
+              <div class="pd-label">Résultats</div>
               <div class="result-row">
                 <div class="res-kpi"><div class="res-kpi-v">4</div><div class="res-kpi-l">Modèles comparés</div></div>
                 <div class="res-kpi"><div class="res-kpi-v">5-fold</div><div class="res-kpi-l">Validation croisée</div></div>
@@ -1012,7 +1006,7 @@
             </div>
           </div>
           <div class="pd-right">
-            <div class="pd-cap-label">🖥️ Résultats — Pipeline ML & Métriques</div>
+            <div class="pd-cap-label">Résultats — Pipeline ML & Métriques</div>
             <div class="pd-iframe-wrap">
               <iframe src="fraud.html" title="Détection de fraude ML" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
               <div class="pd-iframe-overlay"></div>
@@ -1047,15 +1041,15 @@
         <div class="pcard-detail">
           <div class="pd-left">
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🏢</span> Contexte</div>
+              <div class="pd-label">Contexte</div>
               <div class="pd-text">Dans le cadre d'une <strong>simulation de mission pour l'Assurance Maladie</strong>, l'objectif est d'analyser les remboursements de soins 2019 dans le département du Nord (code 59) afin de soutenir la politique de maîtrise des dépenses et d'accès équitable aux soins. Les fichiers mensuels RS2019xx sont volumineux, hétérogènes et nécessitent un traitement automatisé reproductible.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🎯</span> Objectif</div>
+              <div class="pd-label">Objectif</div>
               <div class="pd-text">Automatiser l'ingestion et l'analyse mensuelle des fichiers de remboursements pour produire des <strong>indicateurs par CPAM et spécialité médicale</strong>, détecter les dépassements d'honoraires potentiels et restituer via une base SQLite + exports XML/XSL. Application structurée en Python orienté objet pour garantir la maintenabilité.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🗃️</span> Données</div>
+              <div class="pd-label">Données</div>
               <div class="pd-text"><ul>
                 <li>Fichiers CSV publics RS2019xx — Assurance Maladie (data.gouv.fr)</li>
                 <li>Périmètre : département 59, 7 spécialités (gériatrie, psychiatrie, ophtalmologie, ORL, rhumatologie, pneumologie, dermatologie)</li>
@@ -1064,7 +1058,7 @@
               </ul></div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🛠️</span> Technologies</div>
+              <div class="pd-label">Technologies</div>
               <div class="tech-chips">
                 <span class="tc">Python OOP (dataclasses)</span>
                 <span class="tc">pandas · NumPy</span>
@@ -1074,7 +1068,7 @@
               </div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">📈</span> Résultats</div>
+              <div class="pd-label">Résultats</div>
               <div class="result-row">
                 <div class="res-kpi"><div class="res-kpi-v">≈0,98</div><div class="res-kpi-l">Corrélation base/remb.</div></div>
                 <div class="res-kpi"><div class="res-kpi-v">Top 10</div><div class="res-kpi-l">Spécialités classées</div></div>
@@ -1084,7 +1078,7 @@
             </div>
           </div>
           <div class="pd-right">
-            <div class="pd-cap-label">🖥️ Résultats — Analyse Python</div>
+            <div class="pd-cap-label">Résultats — Analyse Python</div>
             <div class="pd-iframe-wrap">
               <iframe src="soins.html" title="Dépenses de santé" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
               <div class="pd-iframe-overlay"></div>
@@ -1119,15 +1113,15 @@
         <div class="pcard-detail">
           <div class="pd-left">
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🏢</span> Contexte</div>
+              <div class="pd-label">Contexte</div>
               <div class="pd-text">Dans le contexte de la crise COVID-19, les données épidémiques publiées quotidiennement sur <strong>data.gouv.fr</strong> nécessitent un traitement rapide et reproductible pour alimenter les décisions de santé publique. Les consolidations manuelles sont chronophages et introduisent des erreurs. L'objectif est d'automatiser entièrement ce cycle.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🎯</span> Objectif</div>
+              <div class="pd-label">Objectif</div>
               <div class="pd-text">Construire un <strong>pipeline R entièrement reproductible</strong> qui automatise l'ingestion des données publiques, les nettoie, calcule les indicateurs épidémiques (cas, hospitalisations, réanimation, décès) et génère des rapports standardisés R Markdown (HTML/PDF) planifiables et sans intervention manuelle.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🗃️</span> Données</div>
+              <div class="pd-label">Données</div>
               <div class="pd-text"><ul>
                 <li>Fichiers CSV publics — data.gouv.fr et dépôts GitHub officiels</li>
                 <li>Indicateurs : cas confirmés, hospitalisations, admissions en réanimation, décès</li>
@@ -1136,7 +1130,7 @@
               </ul></div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🛠️</span> Technologies</div>
+              <div class="pd-label">Technologies</div>
               <div class="tech-chips">
                 <span class="tc">R</span>
                 <span class="tc">readr (ingestion CSV depuis URL)</span>
@@ -1146,7 +1140,7 @@
               </div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">📈</span> Résultats</div>
+              <div class="pd-label">Résultats</div>
               <div class="pd-text"><ul>
                 <li>Pipeline reproductible : du CSV brut aux rapports standardisés en un script</li>
                 <li>Rapports R Markdown exportables HTML et PDF, paramétrables par région et période</li>
@@ -1156,7 +1150,7 @@
             </div>
           </div>
           <div class="pd-right">
-            <div class="pd-cap-label">🖥️ Résultats — Pipeline R</div>
+            <div class="pd-cap-label">Résultats — Pipeline R</div>
             <div class="pd-iframe-wrap">
               <iframe src="covid.html" title="Pipeline COVID R" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
               <div class="pd-iframe-overlay"></div>
@@ -1191,15 +1185,15 @@
         <div class="pcard-detail">
           <div class="pd-left">
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🏢</span> Contexte</div>
+              <div class="pd-label">Contexte</div>
               <div class="pd-text">Les informations liées à la <strong>mobilité internationale étudiante</strong> (accords bilatéraux, partenaires, dossiers, pièces justificatives, statuts) étaient gérées de manière éparpillée, sans référentiel centralisé. Les recherches étaient lentes, les erreurs de saisie fréquentes et le transfert de connaissances difficile.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🎯</span> Objectif</div>
+              <div class="pd-label">Objectif</div>
               <div class="pd-text">Concevoir et implémenter un <strong>référentiel centralisé</strong> pour standardiser la gestion des dossiers de mobilité : modélisation entités-relations, base Access avec formulaires de saisie guidés, requêtes de suivi et guide procédural pour assurer la pérennité de l'outil.</div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🗃️</span> Données</div>
+              <div class="pd-label">Données</div>
               <div class="pd-text"><ul>
                 <li>Accords bilatéraux — partenaires, universités, quotas, durées</li>
                 <li>Dossiers étudiants — candidatures, statuts, pièces justificatives</li>
@@ -1208,7 +1202,7 @@
               </ul></div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">🛠️</span> Technologies</div>
+              <div class="pd-label">Technologies</div>
               <div class="tech-chips">
                 <span class="tc">Microsoft Access</span>
                 <span class="tc">SQL (requêtes de suivi)</span>
@@ -1217,7 +1211,7 @@
               </div>
             </div>
             <div class="pd-section">
-              <div class="pd-label"><span class="pd-ico">📈</span> Résultats</div>
+              <div class="pd-label">Résultats</div>
               <div class="pd-text"><ul>
                 <li>Modèle E/R complet : 6 entités (Accords, Partenaires, Étudiants, Dossiers, Pièces, Statuts)</li>
                 <li>Base Access opérationnelle avec contraintes d'intégrité référentielle</li>
@@ -1228,7 +1222,7 @@
             </div>
           </div>
           <div class="pd-right">
-            <div class="pd-cap-label">🖥️ Modélisation — Référentiel E/R</div>
+            <div class="pd-cap-label">Modélisation — Référentiel E/R</div>
             <div class="pd-iframe-wrap">
               <iframe src="mobilite.html" title="Mobilité internationale" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe>
               <div class="pd-iframe-overlay"></div>
@@ -1259,7 +1253,7 @@
       <!-- RATP WIDE -->
       <div class="dash-card wide fi">
         <div class="dash-header">
-          <div class="dash-title">📊 Dashboard BI Logistique — RATP</div>
+          <div class="dash-title">Dashboard BI Logistique — RATP</div>
           <div class="dash-tools">
             <span class="dash-tool">Power BI</span><span class="dash-tool">Talend</span>
             <span class="dash-tool">Oracle SQL</span><span class="dash-tool">DAX</span>
@@ -1278,7 +1272,7 @@
       <!-- CACF -->
       <div class="dash-card fi">
         <div class="dash-header">
-          <div class="dash-title">🔍 Application de contrôle — CACF</div>
+          <div class="dash-title">Application de contrôle — CACF</div>
           <div class="dash-tools">
             <span class="dash-tool">QlikView</span><span class="dash-tool">SAS</span><span class="dash-tool">SQL</span>
           </div>
@@ -1296,7 +1290,7 @@
       <!-- Fraude ML -->
       <div class="dash-card fi">
         <div class="dash-header">
-          <div class="dash-title">🤖 Détection de fraude — ML Pipeline</div>
+          <div class="dash-title">Détection de fraude — ML Pipeline</div>
           <div class="dash-tools">
             <span class="dash-tool">Python</span><span class="dash-tool">scikit-learn</span><span class="dash-tool">SMOTE</span>
           </div>
@@ -1314,7 +1308,7 @@
       <!-- Soins santé -->
       <div class="dash-card fi">
         <div class="dash-header">
-          <div class="dash-title">🏥 Dépenses de santé — Assurance Maladie</div>
+          <div class="dash-title">Dépenses de santé — Assurance Maladie</div>
           <div class="dash-tools">
             <span class="dash-tool">Python</span><span class="dash-tool">pandas</span><span class="dash-tool">matplotlib</span>
           </div>
@@ -1332,7 +1326,7 @@
       <!-- COVID R -->
       <div class="dash-card fi">
         <div class="dash-header">
-          <div class="dash-title">🦠 Pipeline COVID — Épidémiologie R</div>
+          <div class="dash-title">Pipeline COVID — Épidémiologie R</div>
           <div class="dash-tools">
             <span class="dash-tool">R</span><span class="dash-tool">ggplot2</span><span class="dash-tool">dplyr</span>
           </div>
@@ -1350,7 +1344,7 @@
       <!-- Mobilité -->
       <div class="dash-card fi">
         <div class="dash-header">
-          <div class="dash-title">🌍 Mobilité Internationale — Référentiel Access</div>
+          <div class="dash-title">Mobilité Internationale — Référentiel Access</div>
           <div class="dash-tools">
             <span class="dash-tool">Access</span><span class="dash-tool">SQL</span><span class="dash-tool">Modélisation E/R</span>
           </div>
@@ -1376,17 +1370,17 @@
       <span class="sec-label">Extraits de code</span>
       <h2 class="sec-title">Compétences techniques en pratique</h2>
       <p class="sec-sub">Requêtes, pipelines et scripts issus de missions réelles ou académiques — SQL avancé, Python, DAX, SAS, QlikView, R, VBA.</p>
-      <p style="margin-top:10px;font-size:.78rem;color:var(--gray2);font-style:italic;display:flex;align-items:center;gap:6px"><span style="color:var(--teal)">🔒</span> Extraits illustratifs reconstitués à partir de missions réelles — noms de tables, schémas et données entièrement fictifs. Le code propriétaire reste confidentiel conformément aux accords en vigueur.</p>
+      <p style="margin-top:10px;font-size:.78rem;color:var(--gray2);font-style:italic;display:flex;align-items:center;gap:6px">Extraits illustratifs reconstitués à partir de missions réelles — noms de tables, schémas et données entièrement fictifs. Le code propriétaire reste confidentiel conformément aux accords en vigueur.</p>
     </div>
 
     <div class="code-tabs fi" id="codeTabs">
-      <button class="ctab active" onclick="showCode('sql')">🗃️ SQL avancé</button>
-      <button class="ctab" onclick="showCode('python')">🐍 Python / pandas</button>
-      <button class="ctab" onclick="showCode('dax')">📊 DAX Power BI</button>
-      <button class="ctab" onclick="showCode('sas')">📋 SAS EG</button>
-      <button class="ctab" onclick="showCode('qlik')">🔍 QlikView Script</button>
-      <button class="ctab" onclick="showCode('r')">📈 R / ggplot2</button>
-      <button class="ctab" onclick="showCode('vba')">⚙️ VBA Excel</button>
+      <button class="ctab active" onclick="showCode('sql')">SQL avancé</button>
+      <button class="ctab" onclick="showCode('python')">Python / pandas</button>
+      <button class="ctab" onclick="showCode('dax')">DAX Power BI</button>
+      <button class="ctab" onclick="showCode('sas')">SAS EG</button>
+      <button class="ctab" onclick="showCode('qlik')">QlikView Script</button>
+      <button class="ctab" onclick="showCode('r')">R / ggplot2</button>
+      <button class="ctab" onclick="showCode('vba')">VBA Excel</button>
     </div>
 
     <!-- SQL -->
@@ -1465,10 +1459,10 @@ SELECT
                                                              AS pct_stock_dormant,
     CASE
         WHEN k.taux_couverture_mois IS NULL    THEN 'N/D'
-        WHEN k.taux_couverture_mois < 1        THEN '🔴 RUPTURE'
-        WHEN k.taux_couverture_mois < 3        THEN '🟠 ALERTE'
-        WHEN k.taux_couverture_mois > 18       THEN '🟡 SURSTOCK'
-        ELSE                                        '🟢 OK'
+        WHEN k.taux_couverture_mois < 1        THEN 'RUPTURE'
+        WHEN k.taux_couverture_mois < 3        THEN 'ALERTE'
+        WHEN k.taux_couverture_mois > 18       THEN 'SURSTOCK'
+        ELSE                                        'OK'
     END                                              AS statut_kpi,
     -- Delta vs même mois N-1
     ROUND(k.taux_couverture_mois - k_n1.taux_couverture_mois, 1) AS delta_vs_n1
@@ -1685,7 +1679,7 @@ RETURN
 -- ═══ Titre KPI dynamique pour carte visuel ═══
 Titre Taux Service =
 VAR _val  = [Taux de Service %]
-VAR _icone = IF( _val >= 0.95, "✅", IF( _val >= 0.85, "⚠️", "🔴" ) )
+VAR _icone = IF( _val >= 0.95, "OK", IF( _val >= 0.85, "ALERTE", "KO" ) )
 RETURN
     _icone & " Taux de service : " & FORMAT( _val, "0.0%" )
 </code></pre>
@@ -2073,12 +2067,12 @@ Public Sub GenererRapportMensuel()
         Quality := xlQualityStandard
 
     Application.StatusBar = False
-    MsgBox "✅ Rapport généré : " & Dir(cheminPDF), vbInformation, "Succès"
+    MsgBox "Rapport généré : " & Dir(cheminPDF), vbInformation, "Succès"
     Exit Sub
 
 GestionErreur:
     Application.StatusBar = False
-    MsgBox "❌ Erreur " & Err.Number & " : " & Err.Description, vbCritical
+    MsgBox "Erreur " & Err.Number & " : " & Err.Description, vbCritical
 End Sub
 
 ' ── Actualisation connexions (gestion timeout) ───────────────────────────────
@@ -2159,27 +2153,22 @@ End Sub
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:8px">
       <a href="https://towardsdatascience.com" target="_blank" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-decoration:none;transition:var(--t)" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-size:1.3rem;margin-bottom:6px">📰</div>
         <div style="font-size:.85rem;font-weight:700;color:var(--white);margin-bottom:3px">Towards Data Science</div>
         <div style="font-size:.75rem;color:var(--gray2)">Articles ML, Data Eng., visualisation</div>
       </a>
       <a href="https://www.getdbt.com/blog" target="_blank" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-decoration:none;transition:var(--t)" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-size:1.3rem;margin-bottom:6px">🔧</div>
         <div style="font-size:.85rem;font-weight:700;color:var(--white);margin-bottom:3px">Blog dbt</div>
         <div style="font-size:.75rem;color:var(--gray2)">Analytics Engineering, modélisation</div>
       </a>
       <a href="https://learn.microsoft.com/fr-fr/power-bi/fundamentals/desktop-what-is-desktop" target="_blank" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-decoration:none;transition:var(--t)" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-size:1.3rem;margin-bottom:6px">📊</div>
         <div style="font-size:.85rem;font-weight:700;color:var(--white);margin-bottom:3px">Power BI Blog</div>
         <div style="font-size:.75rem;color:var(--gray2)">Nouveautés DAX, mises à jour</div>
       </a>
       <a href="https://dataengineering.wiki" target="_blank" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-decoration:none;transition:var(--t)" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-size:1.3rem;margin-bottom:6px">⚙️</div>
         <div style="font-size:.85rem;font-weight:700;color:var(--white);margin-bottom:3px">Data Eng. Weekly</div>
         <div style="font-size:.75rem;color:var(--gray2)">Pipeline, orchestration, cloud</div>
       </a>
       <a href="https://www.linkedin.com/groups/data-france" target="_blank" style="background:var(--card);border:1px solid var(--border);border-radius:10px;padding:16px 18px;text-decoration:none;transition:var(--t)" onmouseover="this.style.borderColor='var(--teal)'" onmouseout="this.style.borderColor='var(--border)'">
-        <div style="font-size:1.3rem;margin-bottom:6px">🇫🇷</div>
         <div style="font-size:.85rem;font-weight:700;color:var(--white);margin-bottom:3px">Communauté Data France</div>
         <div style="font-size:.75rem;color:var(--gray2)">Échanges, offres, tendances marché</div>
       </a>
@@ -2211,37 +2200,37 @@ End Sub
 
         <div class="ci-links">
           <a href="mailto:meryemlachgar2001@gmail.com" class="ci-link">
-            <div class="ci-ico">✉️</div>
+            <div class="ci-ico"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></div>
             <div><div class="ci-lbl">Écrire un e-mail</div><div class="ci-val">meryemlachgar2001@gmail.com</div></div>
           </a>
           <a href="https://github.com/meryem21-sys/portfolio" target="_blank" class="ci-link">
-            <div class="ci-ico">🐙</div>
+            <div class="ci-ico"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg></div>
             <div><div class="ci-lbl">Mon GitHub</div><div class="ci-val">github.com/meryem21-sys/portfolio</div></div>
           </a>
           <a href="https://www.linkedin.com/in/meryem-lachgar/" target="_blank" class="ci-link">
-            <div class="ci-ico">💼</div>
+            <div class="ci-ico"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg></div>
             <div><div class="ci-lbl">Me contacter sur LinkedIn</div><div class="ci-val">linkedin.com/in/meryem-lachgar</div></div>
           </a>
           <a href="tel:+33764027664" class="ci-link">
-            <div class="ci-ico">📞</div>
+            <div class="ci-ico"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
             <div><div class="ci-lbl">Téléphone</div><div class="ci-val">+33 7 64 02 76 64</div></div>
           </a>
           <a href="CV_MeryemLachgar_2026.pdf" target="_blank" class="ci-link">
-            <div class="ci-ico">📄</div>
-            <div><div class="ci-lbl">Télécharger mon CV (FR)</div><div class="ci-val">CV_MeryemLachgar_2026.pdf · mis à jour juin 2026</div></div>
+            <div class="ci-ico"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></div>
+            <div><div class="ci-lbl">Télécharger mon CV (FR)</div><div class="ci-val">CV_MeryemLachgar_2026.pdf · mis à jour décembre 2026</div></div>
           </a>
           <a href="CV_MeryemLachgar_2026_EN.pdf" target="_blank" class="ci-link">
-            <div class="ci-ico">📄</div>
-            <div><div class="ci-lbl">Download my CV (EN)</div><div class="ci-val">CV_MeryemLachgar_2026_EN.pdf · updated June 2026</div></div>
+            <div class="ci-ico"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg></div>
+            <div><div class="ci-lbl">Download my CV (EN)</div><div class="ci-val">CV_MeryemLachgar_2026_EN.pdf · updated December 2026</div></div>
           </a>
           <a href="#" class="ci-link">
-            <div class="ci-ico">📍</div>
-            <div><div class="ci-lbl">Localisation</div><div class="ci-val">Paris 15e · Mobilité France entière</div></div>
+            <div class="ci-ico"><svg class="ic" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><div class="ci-lbl">Localisation</div><div class="ci-val">Paris · Mobilité France &amp; Maroc</div></div>
           </a>
 
         <!-- Formulaire Google Forms -->
         <div style="background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:20px 22px;margin-top:20px;overflow:hidden">
-          <div style="font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--teal);margin-bottom:14px">✉️ &nbsp;Ou écrivez-moi directement</div>
+          <div style="font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--teal);margin-bottom:14px">Ou écrivez-moi directement</div>
           <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdBkYuzMITt5LhQDEezHa6WgwBHiEhMgdJTvmiKQRQJlFCRHg/viewform?embedded=true"
             width="100%" height="620" frameborder="0" marginheight="0" marginwidth="0"
             style="border-radius:8px;filter:invert(0.92) hue-rotate(175deg) brightness(0.95)">
@@ -2257,19 +2246,19 @@ End Sub
           <div style="font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--teal);margin-bottom:18px">Ce que j'apporte à votre équipe</div>
           <ul style="list-style:none;display:flex;flex-direction:column;gap:13px">
             <li style="display:flex;gap:11px;font-size:.87rem;color:var(--gray1);line-height:1.55">
-              <span style="color:var(--teal);flex-shrink:0;font-size:1rem">📊</span>
+              <span style="color:var(--teal);flex-shrink:0;margin-top:2px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
               <span>Des <strong style="color:var(--white)">reportings Power BI actionnables</strong> qui donnent envie aux métiers de regarder leurs données</span>
             </li>
             <li style="display:flex;gap:11px;font-size:.87rem;color:var(--gray1);line-height:1.55">
-              <span style="color:var(--teal);flex-shrink:0;font-size:1rem">⚡</span>
+              <span style="color:var(--teal);flex-shrink:0;margin-top:2px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
               <span>Une capacité à <strong style="color:var(--white)">automatiser ce qui prend du temps</strong> — ETL Talend, SAS, VBA, Python</span>
             </li>
             <li style="display:flex;gap:11px;font-size:.87rem;color:var(--gray1);line-height:1.55">
-              <span style="color:var(--teal);flex-shrink:0;font-size:1rem">🎯</span>
+              <span style="color:var(--teal);flex-shrink:0;margin-top:2px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
               <span>Un sens du <strong style="color:var(--white)">cadrage métier</strong> — je comprends les enjeux avant de coder</span>
             </li>
             <li style="display:flex;gap:11px;font-size:.87rem;color:var(--gray1);line-height:1.55">
-              <span style="color:var(--teal);flex-shrink:0;font-size:1rem">🚀</span>
+              <span style="color:var(--teal);flex-shrink:0;margin-top:2px"><svg class="ic" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>
               <span><strong style="color:var(--white)">Autonome dès le premier mois</strong> — alternance en environnement exigeant</span>
             </li>
           </ul>
@@ -2285,7 +2274,7 @@ End Sub
              style="display:inline-flex;align-items:center;gap:9px;background:linear-gradient(135deg,var(--teal),var(--blue2));color:var(--navy);padding:13px 28px;border-radius:10px;font-weight:800;font-size:.9rem;text-decoration:none;transition:var(--t)"
              onmouseover="this.style.transform='translateY(-2px)';this.style.boxShadow='0 8px 24px rgba(31,95,168,.35)'"
              onmouseout="this.style.transform='none';this.style.boxShadow='none'">
-            ✉️ &nbsp;Me contacter pour un entretien
+            Me contacter pour un entretien
           </a>
           
           <!-- Calendly inline embed -->
