@@ -947,10 +947,80 @@
         </div>
       </div>
 
+      <!-- ═══ P3 — DBT CREDIT CONSO ═══ -->
+      <div class="pcard fi" onclick="openCard('pc7')" id="pc7">
+        <div class="pcard-head">
+          <div class="pcard-num">03</div>
+          <div class="pcard-info">
+            <div class="pcard-title">Pipeline dbt — Crédit à la consommation : de la donnée brute au pilotage du risque</div>
+            <div class="pcard-sub">Projet personnel · dbt Core · DuckDB · SQL · GitHub Actions · données fictives</div>
+          </div>
+          <div class="pcard-meta">
+            <div class="pcard-badges">
+              <span class="pbg pbg-perso">Projet personnel</span>
+              <span class="pbg pbg-acad">Code public</span>
+            </div>
+            <div class="pcard-stack-preview">
+              <span class="sp-tag">dbt</span><span class="sp-tag">SQL</span><span class="sp-tag">DuckDB</span>
+            </div>
+          </div>
+          <div class="pcard-chevron">▼</div>
+        </div>
+        <div class="pcard-detail">
+          <div class="pd-left">
+            <div class="pd-section">
+              <div class="pd-label">Contexte</div>
+              <div class="pd-text">Un établissement de crédit à la consommation doit suivre sa production commerciale et son risque : encours, retards de paiement, défaut. Ce projet reproduit cette chaîne de bout en bout sur un <strong>portefeuille entièrement fictif</strong> (prêt personnel, crédit auto, prêt travaux, LOA, crédit renouvelable).</div>
+            </div>
+            <div class="pd-section">
+              <div class="pd-label">Objectif</div>
+              <div class="pd-text">Construire avec <strong>dbt</strong> un pipeline fiable et documenté : nettoyer les données brutes, appliquer les règles de gestion du risque, livrer un modèle en étoile prêt pour Power BI, et <strong>tester chaque étape</strong> automatiquement.</div>
+            </div>
+            <div class="pd-section">
+              <div class="pd-label">Données</div>
+              <div class="pd-text"><ul>
+                <li>1 500 clients, 3 000 contrats, 52 000 échéances générés par un script Python (graine fixe)</li>
+                <li>Défauts de qualité volontaires à traiter : doublon client, revenu manquant, saisie incohérente</li>
+                <li>Couches staging → intermediate → marts : 2 tables de faits, 4 dimensions, 1 table d'indicateurs de risque</li>
+              </ul></div>
+            </div>
+            <div class="pd-section">
+              <div class="pd-label">Technologies</div>
+              <div class="tech-chips">
+                <span class="tc">dbt Core</span>
+                <span class="tc">SQL · DuckDB</span>
+                <span class="tc b">Tests génériques et de rapprochement</span>
+                <span class="tc b">Macros Jinja</span>
+                <span class="tc b">GitHub Actions (CI)</span>
+                <span class="tc b">Python · Power BI (DAX)</span>
+              </div>
+            </div>
+            <div class="pd-section">
+              <div class="pd-label">Résultats</div>
+              <div class="result-row">
+                <div class="res-kpi"><div class="res-kpi-v">52</div><div class="res-kpi-l">Tests de qualité</div></div>
+                <div class="res-kpi"><div class="res-kpi-v">14</div><div class="res-kpi-l">Modèles dbt</div></div>
+                <div class="res-kpi"><div class="res-kpi-v">CI</div><div class="res-kpi-l">Rejoué à chaque modification</div></div>
+              </div>
+              <div class="pd-text" style="margin-top:10px">Encours mensuel, taux de retard à 30 jours et taux de défaut à 90 jours par produit · rapprochement automatique des montants · encours traité comme un stock (dernière fin de mois) · documentation et lignage générés par dbt · guide de restitution Power BI.</div>
+              <div style="margin-top:14px"><a href="https://github.com/meryem21-sys/dbt-credit-conso" target="_blank" onclick="event.stopPropagation()" class="pd-open-link">Voir le code sur GitHub ↗</a></div>
+            </div>
+          </div>
+          <div class="pd-right">
+            <div class="pd-cap-label">Résultat — encours et taux de défaut (données fictives)</div>
+            <div style="padding:14px;background:#fff"><img src="dbt_encours_defaut.png" alt="Encours et taux de défaut par mois, données fictives" style="width:100%;height:auto;display:block"></div>
+            <div class="pd-cap-footer">
+              <span class="pd-cap-desc">Graphique produit à partir de la table mart_kpi_risque_mensuel</span>
+              <a href="https://github.com/meryem21-sys/dbt-credit-conso" target="_blank" onclick="event.stopPropagation()" class="pd-open-link">Dépôt GitHub ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- ═══ P3 — FRAUDE ML ═══ -->
       <div class="pcard fi" onclick="openCard('pc3')" id="pc3">
         <div class="pcard-head">
-          <div class="pcard-num">03</div>
+          <div class="pcard-num">04</div>
           <div class="pcard-info">
             <div class="pcard-title">Détection de fraude bancaire — Pipeline Machine Learning Python</div>
             <div class="pcard-sub">Projet académique IAS · Python · scikit-learn · 284 807 transactions</div>
@@ -1000,7 +1070,7 @@
               <div class="result-row">
                 <div class="res-kpi"><div class="res-kpi-v">4</div><div class="res-kpi-l">Modèles comparés</div></div>
                 <div class="res-kpi"><div class="res-kpi-v">5-fold</div><div class="res-kpi-l">Validation croisée</div></div>
-                <div class="res-kpi"><div class="res-kpi-v">SMOTE</div><div class="res-kpi-l">Anti data-leakage</div></div>
+                <div class="res-kpi"><div class="res-kpi-v">SMOTE</div><div class="res-kpi-l">Appliqué dans la validation croisée</div></div>
               </div>
               <div class="pd-text" style="margin-top:10px">RandomForest + SMOTE : meilleur rappel sur classe fraude · SVM (class_weight) : bon compromis précision/rappel · seuil calibré sur courbe PR · pipelines reproductibles avec GridSearchCV · proposition de monitoring (drift, recalibrage périodique).</div>
             </div>
@@ -1022,7 +1092,7 @@
       <!-- ═══ P4 — SOINS ═══ -->
       <div class="pcard fi" onclick="openCard('pc4')" id="pc4">
         <div class="pcard-head">
-          <div class="pcard-num">04</div>
+          <div class="pcard-num">05</div>
           <div class="pcard-info">
             <div class="pcard-title">Analyse des dépenses de santé — Pipeline Python & Assurance Maladie</div>
             <div class="pcard-sub">Projet académique · Simulation mission Assurance Maladie · Département du Nord 2019</div>
@@ -1102,14 +1172,14 @@
     <div class="sec-head fi">
       <span class="sec-label">Dashboards</span>
       <h2 class="sec-title">Réalisations en live</h2>
-      <p class="sec-sub">Reconstitutions interactives : données fictives pour les projets professionnels, données ouvertes pour les projets académiques. Aucun chiffre réel d'entreprise n'est publié.</p>
+      <p class="sec-sub">Maquettes web (HTML) reproduisant les rapports réalisés : données fictives pour les projets professionnels, données ouvertes pour les projets académiques. Aucun chiffre réel d'entreprise n'est publié.</p>
     </div>
     <div class="dash-grid">
 
       <!-- RATP WIDE -->
       <div class="dash-card wide fi">
         <div class="dash-header">
-          <div class="dash-title">Dashboard BI Logistique — RATP</div>
+          <div class="dash-title">Tableau de bord logistique — RATP (maquette web)</div>
           <div class="dash-tools">
             <span class="dash-tool">Power BI</span><span class="dash-tool">Talend</span>
             <span class="dash-tool">Oracle SQL</span><span class="dash-tool">DAX</span>
@@ -1128,7 +1198,7 @@
       <!-- CACF -->
       <div class="dash-card fi">
         <div class="dash-header">
-          <div class="dash-title">Application de contrôle — CACF</div>
+          <div class="dash-title">Application de contrôle — CACF (maquette web)</div>
           <div class="dash-tools">
             <span class="dash-tool">QlikView</span><span class="dash-tool">SAS</span><span class="dash-tool">SQL</span>
           </div>
@@ -1212,7 +1282,7 @@
           <button class="cb-copy" onclick="copyCode('sql-code')">Copier</button>
         </div>
         <pre><code id="sql-code" class="language-sql">-- ══════════════════════════════════════════════════════════════════════
--- KPI STOCKS — Taux de couverture & valorisation par famille d'article
+-- KPI STOCKS — Taux de couverture &amp; valorisation par famille d'article
 -- Périmètre : dépôts RATP actifs, mois en cours vs N-1
 -- ══════════════════════════════════════════════════════════════════════
 WITH
@@ -1222,7 +1292,7 @@ cte_stock_mensuel AS (
         s.article_id,
         s.depot_code,
         s.qte_stock_physique,
-        s.qte_stock_valorise * a.prix_moyen_pondere  AS valeur_stock_eur,
+        s.qte_stock_physique * a.prix_moyen_pondere  AS valeur_stock_eur,
         s.mois_stock
     FROM   stock_inventaire s
     JOIN   article a ON a.article_id = s.article_id
@@ -1231,15 +1301,18 @@ cte_stock_mensuel AS (
                SELECT depot_code FROM depot WHERE statut = 'ACTIF'
            )
 ),
--- 2. Consommation moyenne glissante 3 mois (anti-saisonnalité)
+-- 2. Consommation mensuelle moyenne sur 3 mois, au même grain que le stock
+--    (article x dépôt) pour éviter de dupliquer la consommation à la jointure
 cte_conso_moy AS (
     SELECT
         article_id,
-        ROUND(AVG(qte_consommee), 2) AS conso_moy_3m
+        depot_code,
+        ROUND(SUM(qte_consommee) / 3, 2) AS conso_moy_3m
     FROM   mouvement_stock
     WHERE  type_mouvement = 'SORTIE'
-      AND  date_mouvement >= ADD_MONTHS(TRUNC(SYSDATE, 'MM'), -3)
-    GROUP  BY article_id
+      AND  date_mouvement &gt;= ADD_MONTHS(TRUNC(SYSDATE, 'MM'), -3)
+      AND  date_mouvement &lt;  TRUNC(SYSDATE, 'MM')
+    GROUP  BY article_id, depot_code
 ),
 -- 3. Calcul KPI avec alertes multi-niveaux
 cte_kpi AS (
@@ -1253,18 +1326,21 @@ cte_kpi AS (
             SUM(sm.qte_stock_physique)
             / NULLIF(SUM(c.conso_moy_3m), 0),
         1)                                                   AS taux_couverture_mois,
-        -- Part de stock dormant (>12 mois sans mouvement)
-        SUM(CASE WHEN m.derniere_sortie < ADD_MONTHS(SYSDATE,-12)
+        -- Stock dormant : aucune sortie depuis 12 mois, ou jamais sorti
+        SUM(CASE WHEN m.derniere_sortie IS NULL
+                   OR m.derniere_sortie &lt; ADD_MONTHS(TRUNC(SYSDATE, 'MM'), -12)
                  THEN sm.valeur_stock_eur ELSE 0 END)        AS valeur_stock_dormant
     FROM   cte_stock_mensuel sm
     JOIN   article           a  ON a.article_id     = sm.article_id
     JOIN   famille           f  ON f.famille_id     = a.famille_id
     LEFT  JOIN cte_conso_moy c  ON c.article_id     = sm.article_id
+                               AND c.depot_code     = sm.depot_code
     LEFT  JOIN (
-        SELECT article_id, MAX(date_mouvement) AS derniere_sortie
+        SELECT article_id, depot_code, MAX(date_mouvement) AS derniere_sortie
         FROM   mouvement_stock WHERE type_mouvement = 'SORTIE'
-        GROUP  BY article_id
+        GROUP  BY article_id, depot_code
     ) m ON m.article_id = sm.article_id
+       AND m.depot_code = sm.depot_code
     GROUP  BY f.famille_code, f.famille_libelle
 )
 -- 4. Résultat final avec statut KPI et comparaison N-1
@@ -1279,16 +1355,17 @@ SELECT
                                                              AS pct_stock_dormant,
     CASE
         WHEN k.taux_couverture_mois IS NULL    THEN 'N/D'
-        WHEN k.taux_couverture_mois < 1        THEN 'RUPTURE'
-        WHEN k.taux_couverture_mois < 3        THEN 'ALERTE'
-        WHEN k.taux_couverture_mois > 18       THEN 'SURSTOCK'
+        WHEN k.taux_couverture_mois &lt; 1        THEN 'RUPTURE'
+        WHEN k.taux_couverture_mois &lt; 3        THEN 'ALERTE'
+        WHEN k.taux_couverture_mois &gt; 18       THEN 'SURSTOCK'
         ELSE                                        'OK'
     END                                              AS statut_kpi,
     -- Delta vs même mois N-1
-    ROUND(k.taux_couverture_mois - k_n1.taux_couverture_mois, 1) AS delta_vs_n1
+    ROUND(k.taux_couverture_mois - h.taux_couverture_mois, 1)  AS delta_vs_n1
 FROM   cte_kpi k
-LEFT  JOIN cte_kpi_n1 k_n1                        -- vue pré-calculée N-1
-       ON  k_n1.famille_code = k.famille_code
+LEFT  JOIN kpi_stock_historique h                 -- historique mensuel des KPI
+       ON  h.famille_code = k.famille_code
+      AND  h.mois         = ADD_MONTHS(TRUNC(SYSDATE, 'MM'), -12)
 ORDER  BY k.taux_couverture_mois ASC NULLS LAST;
 </code></pre>
       </div>
@@ -1312,11 +1389,9 @@ ORDER  BY k.taux_couverture_mois ASC NULLS LAST;
 import numpy as np
 from sklearn.ensemble import IsolationForest
 from sklearn.preprocessing import StandardScaler
-import warnings
-warnings.filterwarnings('ignore')
 
 
-def pipeline_kpi_stocks(filepath: str, seuil_contamination: float = 0.02) -> dict:
+def pipeline_kpi_stocks(filepath: str, seuil_contamination: float = 0.02) -&gt; dict:
     """
     Pipeline complet : ingestion CSV Oracle → nettoyage → KPI → détection anomalies.
     Contexte : reporting mensuel stocks RATP (Talend export → Python → Power BI).
@@ -1328,7 +1403,7 @@ def pipeline_kpi_stocks(filepath: str, seuil_contamination: float = 0.02) -> dic
     Returns:
         dict avec DataFrames kpi, anomalies, synthese
     """
-    # ── 1. Ingestion & typage ────────────────────────────────────────────────
+    # ── 1. Ingestion &amp; typage ────────────────────────────────────────────────
     df = pd.read_csv(
         filepath, sep=';', encoding='utf-8-sig',
         parse_dates=['date_mouvement', 'date_inventaire'],
@@ -1336,12 +1411,12 @@ def pipeline_kpi_stocks(filepath: str, seuil_contamination: float = 0.02) -> dic
         dtype={'article_id': str, 'depot_code': str, 'famille_code': str}
     )
 
-    # ── 2. Nettoyage & validation ────────────────────────────────────────────
+    # ── 2. Nettoyage &amp; validation ────────────────────────────────────────────
     n_brut = len(df)
     df = (
         df
         .dropna(subset=['article_id', 'qte_stock', 'valeur_stock'])
-        .query('qte_stock >= 0 and valeur_stock >= 0')
+        .query('qte_stock &gt;= 0 and valeur_stock &gt;= 0')
         .drop_duplicates(subset=['article_id', 'depot_code', 'date_inventaire'])
     )
     print(f"[NETTOYAGE] {n_brut} → {len(df)} lignes ({n_brut - len(df)} supprimées)")
@@ -1350,15 +1425,15 @@ def pipeline_kpi_stocks(filepath: str, seuil_contamination: float = 0.02) -> dic
     df['mois'] = df['date_inventaire'].dt.to_period('M')
 
     # Consommation glissante 3 mois par article
-    df = df.sort_values(['article_id', 'date_mouvement'])
+    df = df.sort_values(['article_id', 'depot_code', 'date_inventaire'])
     df['conso_moy_3m'] = (
-        df.groupby('article_id')['qte_conso']
+        df.groupby(['article_id', 'depot_code'])['qte_conso']
           .transform(lambda x: x.rolling(3, min_periods=1).mean())
     )
 
     # Taux de couverture (en mois)
     df['taux_couverture'] = np.where(
-        df['conso_moy_3m'] > 0,
+        df['conso_moy_3m'] &gt; 0,
         df['qte_stock'] / df['conso_moy_3m'],
         np.nan
     )
@@ -1402,15 +1477,17 @@ def pipeline_kpi_stocks(filepath: str, seuil_contamination: float = 0.02) -> dic
         .sort_values('score_anomalie')
     )
 
-    # ── 6. Synthèse executive ────────────────────────────────────────────────
+    # ── 6. Synthèse executive (dernier mois uniquement : le stock ne s'additionne pas dans le temps)
+    dernier = df[df['mois'] == df['mois'].max()]
     synthese = {
-        'total_articles'    : df['article_id'].nunique(),
-        'valeur_totale_M'   : round(df['valeur_stock'].sum() / 1e6, 2),
-        'nb_ruptures'       : (df['statut_kpi'] == 'RUPTURE').sum(),
-        'nb_alertes'        : (df['statut_kpi'] == 'ALERTE').sum(),
-        'nb_surstocks'      : (df['statut_kpi'] == 'SURSTOCK').sum(),
+        'mois'              : str(df['mois'].max()),
+        'total_articles'    : dernier['article_id'].nunique(),
+        'valeur_totale_M'   : round(dernier['valeur_stock'].sum() / 1e6, 2),
+        'nb_ruptures'       : int((dernier['statut_kpi'] == 'RUPTURE').sum()),
+        'nb_alertes'        : int((dernier['statut_kpi'] == 'ALERTE').sum()),
+        'nb_surstocks'      : int((dernier['statut_kpi'] == 'SURSTOCK').sum()),
         'nb_anomalies_ml'   : len(anomalies),
-        'taux_couv_moyen'   : round(df['taux_couverture'].mean(), 1),
+        'taux_couv_median'  : round(dernier['taux_couverture'].median(), 1),
     }
 
     return {'kpi': kpi, 'anomalies': anomalies, 'synthese': synthese}
@@ -1450,7 +1527,7 @@ VAR _dans_delai =
     CALCULATE(
         COUNTROWS( FactCommandes ),
         FactCommandes[statut] = "LIVRE",
-        FactCommandes[delai_reel_j] <= FactCommandes[delai_cible_j]
+        FactCommandes[delai_reel_j] &lt;= FactCommandes[delai_cible_j]
     )
 RETURN
     DIVIDE( _dans_delai, _total, BLANK() )
@@ -1477,19 +1554,20 @@ RETURN
         DISTINCTCOUNT( DimFamille[famille_code] ),
         FILTER(
             VALUES( DimFamille[famille_code] ),
-            [Taux Couverture Moyen] < _seuil
+            [Taux Couverture Moyen] &lt; _seuil
         )
     )
 
 
--- ═══ Valeur stock dormant >12 mois (DAX + table auxiliaire) ═══
+-- ═══ Valeur stock dormant &gt;12 mois (suit la date filtrée, pas la date du jour) ═══
 Valeur Stock Dormant EUR =
-VAR _date_seuil = EDATE( TODAY(), -12 )
+VAR _date_ref   = MAX( DimDate[Date] )
+VAR _date_seuil = EDATE( _date_ref, -12 )
 RETURN
     SUMX(
         FILTER(
             FactStock,
-            RELATED( DimMouvements[derniere_sortie] ) < _date_seuil
+            RELATED( DimMouvements[derniere_sortie] ) &lt; _date_seuil
                 || ISBLANK( RELATED( DimMouvements[derniere_sortie] ) )
         ),
         FactStock[valeur_stock_eur]
@@ -1499,9 +1577,9 @@ RETURN
 -- ═══ Titre KPI dynamique pour carte visuel ═══
 Titre Taux Service =
 VAR _val  = [Taux de Service %]
-VAR _icone = IF( _val >= 0.95, "OK", IF( _val >= 0.85, "ALERTE", "KO" ) )
+VAR _icone = IF( _val &gt;= 0.95, "OK", IF( _val &gt;= 0.85, "ALERTE", "KO" ) )
 RETURN
-    _icone & " Taux de service : " & FORMAT( _val, "0.0%" )
+    _icone &amp; " Taux de service : " &amp; FORMAT( _val, "0.0%" )
 </code></pre>
       </div>
       <div class="code-desc">
@@ -1526,13 +1604,13 @@ RETURN
    Usage    : %rapprochement_kpi(dt_cible=10JUN2026, seuil=0.05)
    ══════════════════════════════════════════════════════════════════════ */
 
-%macro rapprochement_kpi(dt_cible=, seuil=0.05, envoi_mail=Y);
+%macro rapprochement_kpi(dt_cible=, seuil=0.05, envoi_mail=Y, chemin_out=/data/reporting/kpi);
 
-    /* 1. Calcul date veille (gestion weekends & jours fériés) */
-    %let dt_num   = %sysfunc(inputn(&dt_cible, date9.));
-    %let dt_veille = %sysfunc(putn(%eval(&dt_num - 1), date9.));
+    /* 1. Jour ouvré précédent (le lundi est comparé au vendredi) */
+    %let dt_num    = %sysfunc(inputn(&amp;dt_cible, date9.));
+    %let dt_veille = %sysfunc(intnx(weekday, &amp;dt_num, -1), date9.);
 
-    %put NOTE: [RAPPROCHEMENT] J=&dt_cible / J-1=&dt_veille / Seuil=&seuil;
+    %put NOTE: [RAPPROCHEMENT] J=&amp;dt_cible / J-1=&amp;dt_veille / Seuil=&amp;seuil;
 
     /* 2. Extraction et rapprochement depuis Datamart Oracle */
     proc sql noprint;
@@ -1549,14 +1627,14 @@ RETURN
             end             as ecart_pct format=percent8.2,
             case
                 when b.valeur_j = 0 then 'N/D'
-                when abs(calculated ecart_pct) > &seuil then 'ALERTE'
+                when abs(calculated ecart_pct) &gt; &amp;seuil then 'ALERTE'
                 when a.valeur_j = . then 'MANQUANT'
                 else 'OK'
             end             as statut    length=10,
             a.valeur_j - b.valeur_j     as delta_absolu format=comma16.2
-        from  lib_dm.kpi_quotidien(where=(date_stat = "&dt_cible"d))  a
+        from  lib_dm.kpi_quotidien(where=(date_stat = "&amp;dt_cible"d))  a
         left join
-              lib_dm.kpi_quotidien(where=(date_stat = "&dt_veille"d)) b
+              lib_dm.kpi_quotidien(where=(date_stat = "&amp;dt_veille"d)) b
             on a.indicateur_code = b.indicateur_code
         order by statut desc, abs(calculated ecart_pct) desc;
 
@@ -1566,11 +1644,11 @@ RETURN
         where statut = 'ALERTE';
     quit;
 
-    %put NOTE: [ALERTES] &nb_alertes indicateur(s) hors seuil détecté(s).;
+    %put NOTE: [ALERTES] &amp;nb_alertes indicateur(s) hors seuil détecté(s).;
 
     /* 3. Rapport Excel avec mise en forme conditionnelle */
-    ods excel file="&chemin_out./rapport_kpi_&dt_cible..xlsx"
-              options(sheet_name="KPI &dt_cible"
+    ods excel file="&amp;chemin_out./rapport_kpi_&amp;dt_cible..xlsx"
+              options(sheet_name="KPI &amp;dt_cible"
                       frozen_headers='yes'
                       autofilter='all');
 
@@ -1587,21 +1665,21 @@ RETURN
     ods excel close;
 
     /* 4. Envoi e-mail si alertes et option activée */
-    %if &envoi_mail = Y and &nb_alertes > 0 %then %do;
+    %if &amp;envoi_mail = Y and &amp;nb_alertes &gt; 0 %then %do;
         filename mailout email
             to      = ("equipe-data@cacf.fr")
-            subject = "[ALERTE] &nb_alertes KPI hors seuil — &dt_cible"
-            attach  = ("&chemin_out./rapport_kpi_&dt_cible..xlsx");
+            subject = "[ALERTE] &amp;nb_alertes KPI hors seuil — &amp;dt_cible"
+            attach  = ("&amp;chemin_out./rapport_kpi_&amp;dt_cible..xlsx");
         data _null_;
             file mailout;
             put "Bonjour,";
-            put "&nb_alertes indicateur(s) présentent un écart > &seuil % vs J-1.";
+            put "&amp;nb_alertes indicateur(s) présentent un écart &gt; &amp;seuil % vs J-1.";
             put "Rapport joint. Veuillez vérifier avant 9h.";
         run;
         filename mailout clear;
     %end;
 
-    %put NOTE: [FIN] Rapprochement &dt_cible terminé.;
+    %put NOTE: [FIN] Rapprochement &amp;dt_cible terminé.;
 %mend rapprochement_kpi;
 
 /* Appel quotidien planifié (EG Scheduler) */
@@ -1634,9 +1712,11 @@ SET DecimalSep=',';
 SET DateFormat='DD/MM/YYYY';
 SET TimestampFormat='DD/MM/YYYY hh:mm:ss';
 
-LET vDateJ   = Date(Today()-1,   'DD/MM/YYYY');   // Données J-1 (batch nuit)
-LET vDateJ1  = Date(Today()-2,   'DD/MM/YYYY');   // Référence J-2
+LET vDateJ   = Num(Today() - 1);                  // Données J-1 (batch nuit)
+LET vDateJ1  = Num(Today() - 2);                  // Référence J-2
 LET vSeuil   = 5;                                  // Seuil alerte écart en %
+SET vQVD     = '..\Data\QVD\';                    // Dossier des QVD
+SET vRef     = '..\Data\Referentiel\';            // Dossier des référentiels
 
 // ── TABLE 1 : Log batchs planifiés ────────────────────────────────────
 BATCH_MONITORING:
@@ -1651,12 +1731,13 @@ LOAD
     NB_LIGNES_SOURCE,
     NB_LIGNES_CIBLE,
     NB_REJETS,
-    ROUND(NB_REJETS / NullAsValue(NB_LIGNES_SOURCE, 1) * 100, 2)
+    ROUND(NB_REJETS / RangeMax(NB_LIGNES_SOURCE, 1) * 100, 2)
                                            AS PCT_REJETS,
-    IF(BATCH_STATUS = 'KO' OR PCT_REJETS > 1, 'ALERTE', 'OK')
-                                           AS STATUT_ALERTE
-FROM [lib://MonitoringDB/batch_log_daily.qvd] (qvd)
-WHERE DATE_EXEC = '$(vDateJ)';
+    IF(BATCH_STATUS = 'KO'
+       OR NB_REJETS / RangeMax(NB_LIGNES_SOURCE, 1) * 100 &gt; 1,
+       'ALERTE', 'OK')                     AS STATUT_ALERTE
+FROM [$(vQVD)batch_log_daily.qvd] (qvd)
+WHERE Floor(BATCH_DATE) = $(vDateJ);
 
 // ── TABLE 2 : Écarts volumétrie J/J-1 par table Datamart ──────────────
 ECARTS_DATAMART:
@@ -1668,18 +1749,18 @@ LOAD
     NB_LIGNES_J - NB_LIGNES_J1                AS DELTA_LIGNES,
     ROUND(
         (NB_LIGNES_J - NB_LIGNES_J1)
-        / NullAsValue(NB_LIGNES_J1, 1) * 100, 2
+        / RangeMax(NB_LIGNES_J1, 1) * 100, 2
     )                                          AS PCT_DELTA,
     IF(
         ABS(
             (NB_LIGNES_J - NB_LIGNES_J1)
-            / NullAsValue(NB_LIGNES_J1, 1) * 100
-        ) > $(vSeuil),
+            / RangeMax(NB_LIGNES_J1, 1) * 100
+        ) &gt; $(vSeuil),
         'ALERTE', 'OK'
     )                                          AS STATUT_ECART,
     DATE(DATE_CONTROLE, 'DD/MM/YYYY')          AS DATE_CONTROLE
-FROM [lib://MonitoringDB/dm_daily_row_counts.qvd] (qvd)
-WHERE DATE_CONTROLE >= '$(vDateJ1)';
+FROM [$(vQVD)dm_daily_row_counts.qvd] (qvd)
+WHERE Floor(DATE_CONTROLE) &gt;= $(vDateJ1);
 
 // ── TABLE 3 : Référentiel batchs attendus (pour détection absences) ───
 LEFT JOIN (BATCH_MONITORING)
@@ -1688,7 +1769,7 @@ LOAD
     BATCH_NAME,
     PERIODICITE,           // QUOTIDIEN | HEBDO | MENSUEL
     CRITICITE              // CRITIQUE | STANDARD | FAIBLE
-FROM [lib://Referentiel/ref_batch_planning.xlsx]
+FROM [$(vRef)ref_batch_planning.xlsx]
 (ooxml, embedded labels, table is Batchs);
 
 // ── TABLE 4 : Historique 30 jours pour tendance ───────────────────────
@@ -1699,8 +1780,8 @@ LOAD
     BATCH_DURATION_MIN,
     NB_REJETS,
     BATCH_STATUS
-FROM [lib://MonitoringDB/batch_log_histo.qvd] (qvd)
-WHERE BATCH_DATE >= Today() - 30;
+FROM [$(vQVD)batch_log_histo.qvd] (qvd)
+WHERE BATCH_DATE &gt;= Today() - 30;
 </code></pre>
       </div>
       <div class="code-desc">
